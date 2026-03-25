@@ -1,0 +1,13 @@
+{
+  "agent_id": "your-agent-id",
+  "bridge_auth_token": "your-secret-token-here",
+  "peers": {
+    "ray-ceo": "http://localhost:8080",
+    "ray-briefing": "http://localhost:8081"
+  },
+  "openclaw_api": {
+    "base_url": "http://localhost:18789",
+    "auth_type": "bearer",
+    "token": ""
+  }
+}
